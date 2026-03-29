@@ -1,0 +1,85 @@
+2026-02-19 15:02:05 | Token from form (first 16 chars): 61c460000883724d...
+  Computed hash (first 16 chars): dea82486f1aa94f9...
+  Looking for unexpired, unused tokens:
+    - Hash: 708aefe151dd3446..., Expires: 2026-02-19 16:01:40, Used: NULL
+    - Hash: c861174c4f668a2c..., Expires: 2026-02-19 15:59:43, Used: 2026-02-19 16:01:40
+    - Hash: 307fe95e13cc68ae..., Expires: 2026-02-19 15:55:41, Used: 2026-02-19 15:59:43
+    - Hash: dea82486f1aa94f9..., Expires: 2026-02-19 15:54:35, Used: 2026-02-19 15:55:41
+    - Hash: 86b1f902c619b9dd..., Expires: 2026-02-19 15:51:01, Used: 2026-02-19 15:54:35
+    - Hash: 512aff50455d0402..., Expires: 2026-02-19 15:35:28, Used: 2026-02-19 15:51:01
+    - Hash: 3178a1af3aae16e1..., Expires: 2026-02-18 17:02:26, Used: 2026-02-19 15:35:28
+    - Hash: d7a23843463994de..., Expires: 2026-02-18 17:02:13, Used: 2026-02-18 17:02:26
+    - Hash: e96ad326ed03b638..., Expires: 2026-02-18 16:49:26, Used: 2026-02-18 17:02:13
+    - Hash: 5ee1f89ad0341423..., Expires: 2026-02-18 16:44:49, Used: 2026-02-18 16:49:26
+2026-02-19 15:15:00 POST received:
+  Token (raw): 2b6e37e4098dbf0a7df3... (len: 64)
+  Password: ***
+  Token hash: fd5075de42a942d82684fdd5003655b7e4f49724a8ad1c2ebde5b333e6cb4faf
+2026-02-19 15:16:36 POST received:
+  Token (raw): 075506a2eb2678e16178... (len: 64)
+  Password: ***
+  Token hash: ac63cd2c4dc81758869edd0060aa13aca44cdcbe20526ddc95c974b58d254723
+2026-02-19 15:17:41 POST received:
+  Token (raw): 075506a2eb2678e16178... (len: 64)
+  Password: ***
+  Token hash: ac63cd2c4dc81758869edd0060aa13aca44cdcbe20526ddc95c974b58d254723
+Query execute: SUCCESS
+Rows found: 0
+ERROR: Token not found, showing error page
+2026-02-19 15:19:35 POST received:
+  Token (raw): a30285e0b8acbfe18b4c... (len: 64)
+  Password: ***
+  Token hash: f394fb9421f45398a75be38f373f919cbe69b4d57670d18c170c36d908772182
+Query execute: SUCCESS
+Rows found: 0
+ERROR: Token not found, showing error page
+2026-02-19 15:20:05 POST received:
+  Token (raw): 61c460000883724d7644... (len: 64)
+  Password: ***
+  Token hash: dea82486f1aa94f9caa4be7c8f5fa12078b93392184c6f37d313dbdc7de8a3fc
+Query execute: SUCCESS
+Rows found: 0
+ERROR: Token not found, showing error page
+2026-02-19 15:22:42 POST received:
+  Token (raw): d1354d149efea23642df... (len: 64)
+  Password: ***
+  Token hash: 1d7bd58f1cc066fe7d32cffc087fb3ade2df8c5deb55f10db5823305dde5b50a
+Query execute: SUCCESS
+Rows found: 0
+ERROR: Token not found, showing error page
+2026-02-19 15:27:17 POST received:
+  Token (raw): 116511b1fd121fe6300c... (len: 64)
+  Password: ***
+  Token hash: dd554231651278088af6b34263416e59391a1984fdfd25dce60b014e5a1ed8b9
+Query execute: SUCCESS
+Rows found: 1 (id=24)
+2026-02-20 10:10:53 POST received:
+  Token (raw): fbe9c08f6e84419181e3... (len: 64)
+  Password: ***
+  Token hash: f4dd286a84dd0e30bcb01a0f6c42ead0a6946d91f8272d56f1951dd3ae48863a
+Query execute: SUCCESS
+Rows found: 1 (id=25)
+2026-03-08 21:24:17 POST received:
+  Token (raw): 3685f98f328c9c0760e4... (len: 64)
+  Password: ***
+  Token hash: 3cba848907682b8623710a3d5e4d28c2df933ad24ba94cdfe6638daf6ac8f6fc
+Query execute: SUCCESS
+Rows found: 1 (id=35)
+2026-03-08 21:29:30 POST received:
+  Token (raw): 123c4ba58aa9b2d9e5f6... (len: 64)
+  Password: ***
+2026-03-08 21:29:53 POST received:
+  Token (raw): 123c4ba58aa9b2d9e5f6... (len: 64)
+  Password: ***
+  Token hash: b9dad721ba97cb8740e7562d2e32ff02287e15cb7116d17e136ef95eb3b05827
+Query execute: SUCCESS
+Rows found: 1 (id=37)
+2026-03-29 23:44:40 POST received:
+  Token (raw): eaa78df3dcfd0bbcc75d... (len: 64)
+  Password: ***
+  Token hash: 9feec954d42fe3689d9ce3e72cb2d01605166fe685b7ba4541f8cc377a65d5c5
+Query execute: SUCCESS
+Rows found: 1 (id=39)
+2026-03-29 23:54:27 POST received:
+  Token (raw): aebf0db3435f9976b184... (len: 64)
+  Password: ***
